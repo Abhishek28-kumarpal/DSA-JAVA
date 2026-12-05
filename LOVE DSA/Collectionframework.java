@@ -7,6 +7,8 @@ public class Collectionframework{
      // ArrayList --> concrete class
 
 
+//                            ArrayList
+
 ArrayList<Integer> arr= new ArrayList<>();//this is a way to create the ListArray
 
 //add
@@ -80,7 +82,10 @@ marks.ensureCapacity(100);
 System.out.println(marks.isEmpty());
 System.out.println(newList.indexOf(100));
 
-List<Integer> list5= new LinkedList<>();
+
+//                        Linked List
+
+Deque<Integer> list5= new LinkedList<>();
 
 list5.add(20);
 System.out.println(list5);
@@ -101,10 +106,43 @@ System.out.println(list5);
 System.out.println(list5.getFirst());
 // System.out.println(list5.getLast());
 
-list5.peek();
+// System.out.println(list5.peek());
+
 System.out.println(list5);
+
 System.out.println(list5.poll());
-System.out.println(list5.offer());
+
+System.out.println(list5);
+
+System.out.println(list5.offer(40));// add the element from the last of the LinkedList
+
+System.out.println(list5);
+
+
+//                       VECTOR CREATION 
+Vector<Integer> vector= new Vector<>();
+
+vector.add(2);
+System.out.println(vector);
+
+//                        STACK CREATIONS
+
+Stack<Integer> stack=new Stack<>();
+
+stack.push(10);
+stack.push(20);
+stack.push(30);
+System.out.println(stack);
+
+stack.pop();
+System.out.println(stack);
+
+stack.peek();
+System.out.println(stack);
+
+System.out.println(stack.search(10));
+System.out.println(stack.empty());
+
 
 }
 }
