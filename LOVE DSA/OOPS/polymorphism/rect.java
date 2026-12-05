@@ -3,5 +3,4 @@ public class rect extends shape{
     void rect(){
         System.out.println("rectangle is drawing... ");
     }
-
 }
